@@ -69,6 +69,11 @@
 - extension/popup.html、popup.css、popup.js：弹窗界面与逻辑。
 - extension/background.js：后台服务，每 12 小时刷新域名缓存。
 
+## 联系方式
+
+问题与反馈可通过 Telegram 双向机器人联系：[@Drzo_Talk_Bot](https://t.me/Drzo_Talk_Bot)
+（消息会转发给我本人；请勿发送密码、Token 等敏感信息。回复不保证时效。）
+
 ## 免责声明
 
 本项目与 Google、Cloudflare 无任何关联。Cookie 即登录凭证，同步上云自带风险，请自行保管 Worker、D1 数据库与密码；使用风险自负，作者不对账号或数据损失负责。
