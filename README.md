@@ -1,3 +1,5 @@
+<p align="center"><strong>简体中文</strong> | <a href="README.en.md">English</a></p>
+
 # Cookie 同步
 
 一套自托管的 Cookie 同步方案：Chrome 扩展负责上传和同步当前网站的 Cookie，Cloudflare Worker + D1 负责云端存储与管理面板。
@@ -67,9 +69,10 @@
 - extension/popup.html、popup.css、popup.js：弹窗界面与逻辑。
 - extension/background.js：后台服务，每 12 小时刷新域名缓存。
 
+## 免责声明
 
-## License
+本项目与 Google、Cloudflare 无任何关联。Cookie 即登录凭证，同步上云自带风险，请自行保管 Worker、D1 数据库与密码；使用风险自负，作者不对账号或数据损失负责。
 
-This project is released under the [MIT License](./LICENSE). Copyright (c) 2026 Jiong-Vip.
+## 许可
 
-You may use, copy, modify, merge, publish, distribute, sublicense, and sell copies of this software, provided the copyright notice and permission notice are included in all copies or substantial portions. The software is provided "AS IS", without warranty of any kind.
+[MITNC-1.1](LICENSE)（MIT + No Capture License，source-available，非 OSI 开源许可）。
