@@ -91,6 +91,11 @@ The extension follows the Chrome extension API requirements:
 - `extension/background.js`: background service; refreshes the domain
   cache every 12 hours.
 
+## Contact
+
+Questions and feedback via the Telegram two-way bot: [@Drzo_Talk_Bot](https://t.me/Drzo_Talk_Bot)
+(Messages are forwarded to me personally; never send passwords, tokens, or other secrets. Replies are best-effort.)
+
 ## Disclaimer
 
 This project is not affiliated with Google or Cloudflare. Cookies are
